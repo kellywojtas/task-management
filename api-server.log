@@ -1,0 +1,112 @@
+
+ NX   Running target serve for project api and 3 tasks it depends on:
+
+
+
+> nx run data:build  [local cache]
+
+
+> nx run auth:build  [local cache]
+
+
+> nx run api:build  [local cache]
+
+> webpack-cli build --node-env=production
+
+chunk (runtime: main) [1m[32mmain.js[39m[22m (main) 84.9 KiB [1m[33m[entry][39m[22m [1m[32m[rendered][39m[22m
+webpack compiled [1m[32msuccessfully[39m[22m (e00026cb6917eed7)
+
+> nx run api:serve:production
+
+[1m[33mNX Daemon is not running. Node process will not restart automatically after file changes.[39m[22m
+[0m[7m[1m[36m NX [39m[22m[27m[0m  [36mRunning target [1mbuild[22m for project api and [1m2[22m tasks it depends on:[39m
+[2m> [22m[2mnx run[22m data:build  [2m[local cache][22m
+[2m> [22m[2mnx run[22m auth:build  [2m[local cache][22m
+[2m> [22m[2mnx run[22m api:build  [2m[local cache][22m
+> webpack-cli build --node-env=production
+chunk (runtime: main) [1m[32mmain.js[39m[22m (main) 84.9 KiB [1m[33m[entry][39m[22m [1m[32m[rendered][39m[22m
+webpack compiled [1m[32msuccessfully[39m[22m (e00026cb6917eed7)
+[0m[7m[1m[32m NX [39m[22m[27m[0m  [32mSuccessfully ran target [1mbuild[22m for project api and [1m2[22m tasks it depends on[39m
+[2mNx read the output from the cache instead of running the command for 3 out of 3 tasks.[22m
+[1m[31mDebugger listening on ws://localhost:9229/b634db44-4818-448b-9997-ec63cccfdc33[39m[22m
+[1m[31mDebugger listening on ws://localhost:9229/b634db44-4818-448b-9997-ec63cccfdc33[39m[22m
+[1m[31mFor help, see: https://nodejs.org/en/docs/inspector[39m[22m
+[1m[31m[39m[22m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +10ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +17ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOrganizationsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuditModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTasksModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/api}:[39m[38;5;3m +2ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api, GET} route[39m[38;5;3m +3ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/register, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/me, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mOrganizationsController {/api/organizations}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/organizations, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/organizations, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/organizations/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/organizations/:id/hierarchy, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/organizations/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/organizations/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mTasksController {/api/tasks}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/tasks, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/tasks, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/tasks/organization/:organizationId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/tasks/assignee/:assigneeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/tasks/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/tasks/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/tasks/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuditController {/api/audit-log}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/audit-log, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/audit-log/user/:userId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/audit-log/resource/:resource, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/audit-log/stats, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +2ms[39m
+[32m[Nest] 82258  - [39m10/30/2025, 3:08:50 PM [32m    LOG[39m [32m🚀 Application is running on: http://localhost:3000/api[39m
+[1m[31m[31m[Nest] 82258  - [39m[31m10/30/2025, 3:27:14 PM [31m  ERROR[39m[31m [38;5;3m[ExceptionsHandler] [39m[31mEntityMetadataNotFoundError: No metadata for "User" was found.[39m[22m
+[1m[31m    at DataSource.getMetadata [90m(/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31msrc/data-source/DataSource.ts:451:30[90m)[39m[31m[39m[22m
+[1m[31m    at Repository.get metadata [as metadata] [90m(/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31msrc/repository/Repository.ts:54:40[90m)[39m[31m[39m[22m
+[1m[31m    at Repository.findOne [90m(/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31msrc/repository/Repository.ts:626:42[90m)[39m[31m[39m[22m
+[1m[31m    at AuthService.validateUser [90m(/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31mapps/api/src/app/auth/auth.service.ts:19:44[90m)[39m[31m[39m[22m
+[1m[31m    at AuthService.login [90m(/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31mapps/api/src/app/auth/auth.service.ts:32:29[90m)[39m[31m[39m[22m
+[1m[31m    at AuthController.login [90m(/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31mapps/api/src/app/auth/auth.controller.ts:14:29[90m)[39m[31m[39m[22m
+[1m[31m    at [90m/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31mnode_modules/[4m@nestjs[24m/core/router/router-execution-context.js:38:29[39m[22m
+[1m[31m[90m    at processTicksAndRejections (node:internal/process/task_queues:105:5)[39m[31m[39m[22m
+[1m[31m    at [90m/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31mnode_modules/[4m@nestjs[24m/core/router/router-execution-context.js:46:28[39m[22m
+[1m[31m    at [90m/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31mnode_modules/[4m@nestjs[24m/core/router/router-proxy.js:9:17[39m[22m
+[1m[31m[39m[22m
+[1m[31m[31m[Nest] 82258  - [39m[31m10/30/2025, 3:28:34 PM [31m  ERROR[39m[31m [38;5;3m[ExceptionsHandler] [39m[31mEntityMetadataNotFoundError: No metadata for "User" was found.[39m[22m
+[1m[31m    at DataSource.getMetadata [90m(/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31msrc/data-source/DataSource.ts:451:30[90m)[39m[31m[39m[22m
+[1m[31m    at Repository.get metadata [as metadata] [90m(/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31msrc/repository/Repository.ts:54:40[90m)[39m[31m[39m[22m
+[1m[31m    at Repository.findOne [90m(/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31msrc/repository/Repository.ts:626:42[90m)[39m[31m[39m[22m
+[1m[31m    at AuthService.validateUser [90m(/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31mapps/api/src/app/auth/auth.service.ts:19:44[90m)[39m[31m[39m[22m
+[1m[31m    at AuthService.login [90m(/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31mapps/api/src/app/auth/auth.service.ts:32:29[90m)[39m[31m[39m[22m
+[1m[31m    at AuthController.login [90m(/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31mapps/api/src/app/auth/auth.controller.ts:14:29[90m)[39m[31m[39m[22m
+[1m[31m    at [90m/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31mnode_modules/[4m@nestjs[24m/core/router/router-execution-context.js:38:29[39m[22m
+[1m[31m[90m    at processTicksAndRejections (node:internal/process/task_queues:105:5)[39m[31m[39m[22m
+[1m[31m    at [90m/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31mnode_modules/[4m@nestjs[24m/core/router/router-execution-context.js:46:28[39m[22m
+[1m[31m    at [90m/Users/kellywojtas/Documents/git/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management/[39m[31mnode_modules/[4m@nestjs[24m/core/router/router-proxy.js:9:17[39m[22m
+[1m[31m[39m[22m
+[7m[1m[36m NX [39m[22m[27m [1mProcess exited with code null, waiting for changes to restart...[22m
