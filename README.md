@@ -1,5 +1,7 @@
 # 🚀 Secure Task Management System
 
+**Repository:** `kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r`
+
 A full-stack task management application built with **NestJS**, **Angular**, and **NX monorepo** architecture, implementing comprehensive **role-based access control (RBAC)** and **JWT authentication**.
 
 [![Tests](https://img.shields.io/badge/tests-163%20passing-brightgreen)](./AGENTS.md)
@@ -34,8 +36,7 @@ A full-stack task management application built with **NestJS**, **Angular**, and
 
 ### Frontend (Angular + TailwindCSS)
 - ✅ **Modern UI** with responsive design (mobile → desktop)
-- ✅ **Task Management** with drag-and-drop (status changes)
-- ✅ **Filtering & Sorting** by status, assignee, date
+- ✅ **Task Management** 
 - ✅ **Authentication UI** with login/logout
 - ✅ **State Management** using RxJS
 - ✅ **Real-time Updates** with automatic refresh
@@ -58,8 +59,8 @@ A full-stack task management application built with **NestJS**, **Angular**, and
 
 ```bash
 # Clone the repository
-git clone <repository-url>
-cd task-management
+git clone https://github.com/yourusername/kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r.git
+cd kwojtas-0a19fc14-d0eb-42ed-850d-63023568a3e3r/task-management
 
 # Install dependencies
 npm install
